@@ -1,9 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  图标前景：左边一个播放三角（视频），右边三条长短不一的横线（漫画页 / 文字）。
+  对应应用里「视频书架 + 漫画书架」两套模式。
+  所有图形收在中心 72dp 安全区内，圆形遮罩下不会被切到。
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- 播放 -->
     <path
-        android:fillColor="#FF2C55"
-        android:pathData="M42,34 L42,74 L74,54 Z" />
+        android:pathData="M27,37 L47,54 L27,71 Z"
+        android:fillColor="#FFFFB020"
+        android:strokeColor="#FFFFB020"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <!-- 漫画 / 文字：三条横线，长度递减 -->
+    <path
+        android:pathData="M59.5,35 L78.5,35 A4.5,4.5 0 0 1 78.5,44 L59.5,44 A4.5,4.5 0 0 1 59.5,35 Z"
+        android:fillColor="#FFF2EDE4"
+        android:fillAlpha="0.92" />
+
+    <path
+        android:pathData="M59.5,49.5 L74.5,49.5 A4.5,4.5 0 0 1 74.5,58.5 L59.5,58.5 A4.5,4.5 0 0 1 59.5,49.5 Z"
+        android:fillColor="#FFF2EDE4"
+        android:fillAlpha="0.6" />
+
+    <path
+        android:pathData="M59.5,64 L67.5,64 A4.5,4.5 0 0 1 67.5,73 L59.5,73 A4.5,4.5 0 0 1 59.5,64 Z"
+        android:fillColor="#FFF2EDE4"
+        android:fillAlpha="0.34" />
+
 </vector>

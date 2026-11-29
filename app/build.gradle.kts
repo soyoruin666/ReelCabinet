@@ -13,8 +13,8 @@ android {
         applicationId = "com.localreel.player"
         minSdk = 26
         targetSdk = 35
-        versionCode = 48
-        versionName = "2.1.8"
+        versionCode = 49
+        versionName = "1.0.0"
     }
 
     // 签名配置：keystore 与密码都不进仓库。

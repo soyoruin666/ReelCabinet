@@ -30,14 +30,10 @@
 
 ## 自己编译
 
-**不装 Android Studio**：本仓库自带 GitHub Actions。fork 或 push 后进 Actions，选 `Build APK` → `Run workflow`，跑完在运行记录底部下载 artifact（debug 与 release 各一个）。
-
-**用 Android Studio**：打开工程根目录，等 Gradle 同步完成，`Build → Build Bundle(s)/APK(s) → Build APK(s)`，产物在 `app/build/outputs/apk/debug/`。
-
-没有 `release.jks` 时，`assembleRelease` 会自动退回 debug 签名，所以 clone 下来直接能编，不会报错。
+fork 后进 Actions，选 `Build APK` → `Run workflow`，跑完在运行记录底部取 artifact（debug 与 release 各一个）。想本地编就直接用 Android Studio 打开根目录 Build——仓库里没有 `release.jks`，构建会自动退回 debug 签名，clone 下来不会报错。
 
 ## 版本
 
-当前 `v2.1.8`（versionCode 48）。改动记录见 [Releases](../../releases)。
+当前 `v1.0.0`（versionCode 49）。改动记录见 [Releases](../../releases)。
 
 包名 `com.localreel.player`，桌面显示名「随手看」，项目名 ReelCabinet。包名长期不变，可直接覆盖升级。

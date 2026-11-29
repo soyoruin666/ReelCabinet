@@ -1,5 +1,7 @@
 # 随手看（ReelCabinet）
 
+<img align="right" width="96" src="docs/icon.png" alt="随手看图标">
+
 一个 Android 本地视频 / 图片播放器。不走系统媒体库，直接读文件夹——包括 `.` 开头的隐藏目录。
 
 ## 为什么做这个

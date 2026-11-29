@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_dark">#FF141418</color>
+    <color name="surface_card">#FF1E1E24</color>
+    <color name="accent_red">#FFFF2C55</color>
+    <color name="accent_amber">#FFFFB020</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="pill_bg">#99000000</color>
+    <color name="divider_dark">#22FFFFFF</color>
+</resources>

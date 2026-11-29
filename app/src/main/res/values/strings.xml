@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">随手看</string>
+    <string name="grant_permission_title">需要所有文件访问权限</string>
+    <string name="grant_permission_desc">为直接读取本地视频、图片以及 . 开头的隐藏文件夹（如 .videos），请授予「所有文件访问权限」。</string>
+    <string name="grant_permission_btn">去授权</string>
+    <string name="choose_folder">选择文件夹</string>
+    <string name="empty_folder_hint">当前文件夹没有视频\n打开媒体库，换个文件夹或导入新目录</string>
+    <string name="empty_image_hint">当前文件夹没有图片\n打开媒体库，换个文件夹或导入新目录</string>
+    <string name="speed_2x_label">2.0x 倍速播放中</string>
+    <string name="loop_one">单集循环</string>
+    <string name="auto_next">播完切下一条</string>
+    <string name="sort_name">名称 ↑</string>
+    <string name="sort_name_desc">名称 ↓</string>
+    <string name="sort_time">时间 ↓ 最新</string>
+    <string name="sort_time_asc">时间 ↑ 最早</string>
+    <string name="sort_random">随机</string>
+
+    <!-- 媒体库抽屉 -->
+    <string name="library">媒体库</string>
+    <string name="back">返回</string>
+    <string name="list_title">%1$s · %2$d</string>
+    <string name="list_close">关闭</string>
+    <string name="list_empty">这个文件夹里没有内容</string>
+    <string name="list_meta">%1$s · %2$s</string>
+    <string name="list_meta_no_parent">%1$s</string>
+    <string name="swipe_hint">左右拖动调进度 · 快速左划看列表 · 点下方清屏</string>
+    <string name="rail_expand">展开控制栏</string>
+    <string name="rail_collapse">收起控制栏</string>
+    <string name="mode_video">视频</string>
+    <string name="mode_image">漫画</string>
+    <string name="mode_switch_to_image">切换到漫画模式</string>
+    <string name="mode_switch_to_video">切换到视频模式</string>
+    <string name="mode_switched_image">已切换到漫画模式</string>
+    <string name="mode_switched_video">已切换到视频模式</string>
+    <string name="import_folder">+ 导入</string>
+    <string name="parent_row">上一级</string>
+    <string name="section_folders">文件夹</string>
+    <string name="section_files">文件</string>
+    <string name="section_roots">已导入的文件夹</string>
+    <string name="folder_count_video">%1$d 个视频</string>
+    <string name="folder_count_image">%1$d 张图片</string>
+    <string name="folder_count_none">空</string>
+    <string name="root_removed">已从媒体库移除</string>
+    <string name="open_library">打开媒体库</string>
+    <string name="bookshelf_empty">这里没有图片\n从媒体库进入有图片的文件夹，或导入新目录</string>
+    <string name="image_counter">%1$d / %2$d</string>
+    <string name="image_load_failed">无法解码这张图片</string>
+    <string name="remove_hint">长按可移出媒体库</string>
+    <string name="reader_hint">左右滑动翻页 · 长图上下滑动 · 点画面显示工具栏 · 下方列表可拖动</string>
+    <string name="reader_empty">这里没有可读取的图片
+返回书架，或换一个文件夹</string>
+
+    <!-- 书架 -->
+    <string name="back_to_shelf">返回书架</string>
+    <string name="shelf_video_title">视频书架</string>
+    <string name="shelf_image_title">漫画书架</string>
+    <string name="shelf_collection">收纳夹</string>
+    <string name="shelf_collection_hint">收纳夹名称</string>
+    <string name="shelf_menu">更多</string>
+    <string name="shelf_menu_cancel">取消</string>
+    <string name="shelf_folder_count">%1$d 个</string>
+    <string name="shelf_empty_badge">空</string>
+    <string name="shelf_empty_hint">空收纳夹\n点 ⋮ 或右上「＋」放东西进来</string>
+    <string name="shelf_add_folder">＋ 文件夹</string>
+    <string name="shelf_import_folder_menu">导入新文件夹…</string>
+    <string name="shelf_new_collection">＋ 收纳夹</string>
+    <string name="shelf_rename">重命名</string>
+    <string name="shelf_delete">删除收纳夹</string>
+    <string name="shelf_remove">从书架移除</string>
+    <string name="shelf_move_into">移入收纳夹</string>
+    <string name="shelf_move_out">移出收纳夹</string>
+    <string name="shelf_delete_confirm">删除后，里面的 %1$d 个文件夹会回到书架</string>
+    <string name="shelf_empty_video">书架还是空的\n加一个视频文件夹，或切到漫画书架</string>
+    <string name="shelf_empty_image">书架还是空的\n加一个漫画文件夹，或切到视频书架</string>
+    <string name="shelf_added">已加入书架</string>
+    <string name="shelf_imported">已导入：%1$s</string>
+    <string name="shelf_loading">正在整理书架…</string>
+    <string name="shelf_collection_empty">收纳夹还是空的\n点右上「＋」从书架里挑文件夹放进来</string>
+    <string name="shelf_pick_from_shelf">从书架添加</string>
+    <string name="shelf_add_folders">加图集</string>
+    <string name="shelf_pick_into">加入「%1$s」</string>
+    <string name="shelf_pick_empty">书架里没有可以添加的文件夹\n先把文件夹导入书架</string>
+    <string name="shelf_import_folder">从手机导入文件夹</string>
+    <string name="import_depth_sub">这个文件夹怎么摆上书架？</string>
+    <string name="import_depth_sub_memory">怎么摆上书架？（视频和漫画分开记）</string>
+    <string name="import_depth_again">按上次：%1$s</string>
+    <string name="import_depth_single_short">整张导入</string>
+    <string name="import_depth_one_short">按第一层分开</string>
+    <string name="import_depth_all_short">展开到底</string>
+    <string name="import_depth_again_hint">直接导入；选下面别的会换一种方式，并记住</string>
+    <string name="import_depth_single">整张导入</string>
+    <string name="import_depth_single_hint">只占一张卡，里面的子文件夹跟着它一起走</string>
+    <string name="import_depth_one">按第一层子文件夹分开</string>
+    <string name="import_depth_one_hint">每个装着图集的子文件夹各占一张卡</string>
+    <string name="import_depth_all">一直展开到每一本</string>
+    <string name="import_depth_all_hint">有多少层拆多少层，适合一个大目录里放很多套</string>
+    <string name="shelf_loose_folder">未收纳</string>
+    <string name="shelf_added_count">已添加 %1$d 个文件夹</string>
+
+    <!-- 书架分区 / 批量 -->
+    <string name="shelf_section_collections">收纳夹</string>
+    <string name="shelf_section_folders">未收纳</string>
+    <string name="shelf_collapse">折叠</string>
+    <string name="shelf_expand">展开</string>
+    <string name="shelf_batch">批量</string>
+    <string name="shelf_select">选择</string>
+    <string name="shelf_batch_title">已选 %1$d</string>
+    <string name="shelf_batch_all">全选</string>
+    <string name="shelf_batch_none">取消全选</string>
+    <string name="shelf_batch_done">完成</string>
+    <string name="shelf_batch_move">移入</string>
+    <string name="shelf_batch_out">移出</string>
+    <string name="shelf_batch_remove">移除</string>
+    <string name="shelf_batch_nothing">先点选要处理的文件夹</string>
+    <string name="shelf_batch_no_folder">收纳夹不能这样移动，请选择文件夹</string>
+    <string name="shelf_batch_remove_confirm">从书架移除选中的 %1$d 项？\n收纳夹里的文件夹会回到书架，本地文件不会被删除。</string>
+    <string name="shelf_batch_removed">已移除 %1$d 项</string>
+    <string name="shelf_batch_moved">已移入收纳夹：%1$d 项</string>
+    <string name="shelf_batch_moved_out">已移出收纳夹：%1$d 项</string>
+    <string name="shelf_add_menu">添加</string>
+    <string name="shelf_action_failed">这一步出错了（%1$s），已记入「上次崩溃日志」</string>
+    <string name="shelf_mode_switch">切换到%1$s</string>
+
+    <!-- 漫画阅读器 -->
+    <string name="reader_prev">上一张</string>
+    <string name="reader_next">下一张</string>
+    <string name="reader_album_switch">图集 %1$d / %2$d</string>
+    <string name="reader_edge_next">继续左划 · 进入下一个图集「%1$s」</string>
+    <string name="reader_edge_prev">继续右划 · 回到上一个图集「%1$s」</string>
+    <string name="reader_edge_next_v">继续上划 · 进入下一个图集「%1$s」</string>
+    <string name="reader_edge_prev_v">继续下划 · 回到上一个图集「%1$s」</string>
+    <string name="reader_edge_last">已经是最后一个图集</string>
+    <string name="reader_edge_first">已经是第一个图集</string>
+    <string name="reader_horizontal">横读</string>
+    <string name="reader_vertical">竖读</string>
+    <string name="reader_switch_layout">切换横向/竖向阅读</string>
+    <string name="reader_hint_vertical">上下滑动连续阅读 · 点画面显示工具栏 · 下方列表可拖动</string>
+    <string name="reader_strip_hint">拖动列表，画面会跟着切到中间那张</string>
+
+    <!-- 播放页 / 文件夹展开 -->
+    <string name="play_all">▶ 全部</string>
+    <string name="play_this_folder">▶ 播放</string>
+    <string name="current_folder_list">当前文件夹列表</string>
+    <string name="media_library_entry">媒体库（导入 / 浏览）</string>
+    <string name="folder_empty_videos">这个文件夹里没有视频</string>
+    <string name="folder_section_sub">子文件夹</string>
+    <string name="folder_section_video">视频</string>
+    <string name="folder_sub_count">%1$d 个视频</string>
+    <string name="folder_sub_deep">%1$d 个视频 · %2$d 个子文件夹</string>
+    <string name="swipe_hint2">左右拖动调进度 · 快划看列表 · 点下方清屏</string>
+    <string name="clean_toggled">清屏已开启，点画面恢复</string>
+    <string name="peek_shelf_hint">视频已暂停，点左上角返回继续播放</string>
+    <string name="seek_hint">拖动中松手生效</string>
+    <string name="batch_entry">批量选择</string>
+    <string name="library_entry">媒体库</string>
+    <string name="rescan_library">递归扫描子文件夹</string>
+    <string name="rescan_need_root">还没有导入文件夹，先选一个目录</string>
+    <string name="shelf_clear_loose">清空未收纳书架</string>
+    <string name="shelf_clear_loose_confirm">从书架移除 %1$d 个文件夹（收纳夹保留，手机里的文件不受影响）</string>
+    <string name="shelf_cleared">已移出 %1$d 个文件夹</string>
+    <string name="shelf_clear_none">书架已经是干净的了</string>
+    <string name="scan_title">正在递归扫描</string>
+    <string name="scan_progress_start">准备中…</string>
+    <string name="scan_progress">已检查 %1$d 个文件夹 · 找到 %2$d 个</string>
+    <string name="scan_progress_scope">范围：%1$s</string>
+    <string name="scan_scope_count">书架中的 %1$d 个文件夹</string>
+    <string name="scan_cancel">取消</string>
+    <string name="scan_cancelled">已取消扫描</string>
+    <string name="scan_no_cards">书架里没有可扫描的文件夹，先导入一个</string>
+    <string name="rescanned">扫描完成，新增 %1$d 个文件夹</string>
+
+    <!-- 统一挑选面板 / 拖动 -->
+    <string name="shelf_drop_into">松手放入</string>
+    <string name="shelf_drop_done">已放入「%1$s」</string>
+    <string name="shelf_drag_hint_move">拖动调整收纳夹顺序 · 松手保存</string>
+    <string name="shelf_drag_hint">长按卡片拖动 · 拖到收纳夹上松手放入</string>
+    <string name="shelf_pick_search">搜索图集</string>
+    <string name="shelf_pick_none_match">没有匹配的图集</string>
+    <string name="shelf_pick_confirm">添加 %1$d 个</string>
+    <string name="shelf_pick_sub">已有 %1$d 个图集</string>
+    <string name="shelf_pick_target_sub">选一个收纳夹放进去</string>
+    <string name="shelf_batch_move_sub">正在移动 %1$d 个图集</string>
+    <string name="shelf_batch_no_collection">还没有收纳夹，点左下角新建一个</string>
+    <string name="shelf_crash_found">上次运行出错了，可在书架「＋」菜单里查看日志</string>
+    <string name="shelf_crash_log">上次崩溃日志</string>
+    <string name="shelf_crash_copy">复制</string>
+    <string name="shelf_crash_sub">复制这段发给开发者就能定位问题</string>
+    <string name="shelf_crash_copied">已复制到剪贴板</string>
+
+    <!-- 更换封面（两层：要几张 → 从哪儿选） -->
+    <string name="cover_sheet_title">更换封面</string>
+    <string name="cover_sheet_status">%1$d×%2$d 卡 · %3$d 个格子 · 现在 %4$d 张</string>
+    <string name="cover_sheet_multi">多张铺格子</string>
+    <string name="cover_sheet_multi_sub">挑几张就铺几格，最多 %1$d 张</string>
+    <string name="cover_sheet_single">一张铺满整张卡</string>
+    <string name="cover_sheet_single_sub">只挑 1 张，剩下的格子不补</string>
+    <string name="cover_sheet_reset">恢复自动封面</string>
+    <string name="cover_sheet_reset_sub">清掉自定义，按收纳夹里的内容自动拼</string>
+    <string name="cover_sheet_source_multi_sub">最多 %1$d 张 · 从哪儿选</string>
+    <string name="cover_sheet_source_single_sub">挑 1 张 · 从哪儿选</string>
+    <string name="cover_sheet_src_covers">从图集封面里选</string>
+    <string name="cover_sheet_src_covers_sub">这个收纳夹里每个图集各取一张</string>
+    <string name="cover_sheet_src_media">从收纳夹里的图里选</string>
+    <string name="cover_sheet_src_media_sub">翻这里的全部图片 / 视频首帧</string>
+    <string name="cover_sheet_src_folder_media">从这个图集里选</string>
+    <string name="cover_sheet_src_folder_media_sub">翻这个文件夹里的图片 / 视频首帧</string>
+    <string name="cover_sheet_src_gallery">从手机相册选</string>
+    <string name="cover_sheet_src_gallery_sub">相册里的任意图片，可多选</string>
+    <string name="cover_sheet_back">‹ 返回</string>
+
+
+    <!-- 统一面板：确认 / 输入 / 选文件夹 -->
+    <string name="sheet_cancel">取消</string>
+    <string name="sheet_ok">确定</string>
+    <string name="shelf_pick_in_holder">在「%1$s」· %2$d 个</string>
+    <string name="shelf_pick_count">%1$d 个</string>
+    <string name="shelf_pick_empty_loose">没有可以加进来的图集了
+书架上的图集都在收纳夹里，可以从卡片菜单调整归属</string>
+    <string name="shelf_new_collection_title">新建收纳夹</string>
+    <string name="shelf_new_collection_sub">给这一组图集起个名字，留空就叫「收纳夹」</string>
+    <string name="shelf_rename_sub">只改书架上的显示名，手机里的文件夹不动</string>
+    <string name="shelf_delete_title">删除收纳夹</string>
+    <string name="shelf_confirm_remove_title">移除所选</string>
+    <string name="shelf_clear_loose_title">清除未收纳</string>
+    <string name="shelf_clear_action">清空</string>
+    <string name="folder_picker_title">选择文件夹</string>
+    <string name="folder_picker_pick">用这个文件夹</string>
+    <string name="folder_picker_up">↑ 上一级</string>
+    <string name="folder_picker_recursive">扫描子目录</string>
+    <string name="folder_picker_hidden">显示隐藏目录</string>
+    <string name="folder_picker_count_video">当前层 %1$d 个视频</string>
+    <string name="folder_picker_count_image">当前层 %1$d 张图片</string>
+    <string name="folder_picker_enter">点击进入目录</string>
+    <string name="folder_picker_empty">这里没有子文件夹</string>
+
+    <!-- 重命名 / 封面 / 尺寸 -->
+    <string name="shelf_change_cover">更换封面</string>
+    <string name="shelf_cover_custom">从相册选一张</string>
+    <string name="shelf_cover_auto">用第一张图（默认）</string>
+    <string name="shelf_cover_failed">封面设置失败，换一张试试</string>
+    <string name="shelf_cover_done">封面已更新</string>
+    <string name="shelf_resize">调整大小</string>
+    <string name="shelf_resize_drag">拖动改变大小 · 当前 %1$d×%2$d · 松手保存</string>
+    <string name="shelf_resize_size">%1$d × %2$d</string>
+    <string name="shelf_resize_done">已改成 %1$d×%2$d</string>
+    <string name="shelf_resize_gesture">按住卡片右上角 ⋮ 往下拖变大、往上拖变小，松手就保存</string>
+    <string name="shelf_resize_hint">按住往右下拉，选中的格子就是卡片大小</string>
+    <string name="shelf_cover_single_folder">单图铺满 · 从收纳夹选 1 张</string>
+    <string name="shelf_cover_single_gallery">单图铺满 · 从相册选 1 张</string>
+    <string name="shelf_cover_single_title">单图铺满整张卡</string>
+    <string name="shelf_drag_handle">拖动排序</string>
+    <string name="shelf_cover_title">封面 · 最多 %3$d 张，按点选顺序铺</string>
+    <string name="shelf_cover_from_folder">从收纳夹里选 %1$d 张</string>
+    <string name="shelf_cover_from_gallery">从手机相册选 %1$d 张</string>
+    <string name="shelf_cover_gallery_short">从相册选</string>
+    <string name="shelf_cover_pick_sub">最多选 %1$d 张，点选顺序就是铺进格子的顺序</string>
+    <string name="shelf_cover_confirm">确定 %1$d/%2$d</string>
+    <string name="shelf_cover_full">最多 %1$d 张，先取消一张再选</string>
+    <string name="shelf_cover_no_images">收纳夹里还没有图片</string>
+    <string name="shelf_cover_from_folders">用里面图集的封面（选 %1$d 张）</string>
+    <string name="shelf_cover_from_folders_title">这个收纳夹里的图集封面 · 勾几张就铺几格</string>
+    <string name="shelf_cover_no_covers">这个收纳夹里的图集还没有可用封面</string>
+    <string name="shelf_cover_from_this_folder">从这个图集里选一张</string>
+    <string name="shelf_cover_from_gallery_one">从手机相册选一张</string>
+    <string name="shelf_cover_folder_pick">选一张当封面</string>
+    <string name="shelf_cover_folder_done">图集封面已更新</string>
+    <string name="shelf_cover_folder_auto">恢复默认（第一张图）</string>
+    <string name="shelf_cover_folder_auto_done">已恢复默认封面</string>
+    <string name="shelf_cover_no_media">这个图集里还没有图</string>
+    <string name="shelf_cover_state_custom">自定义封面</string>
+    <string name="shelf_cover_state_auto">自动 · 第一张图</string>
+
+    <string name="shelf_cover_auto_done">已恢复自动封面</string>
+    <string name="shelf_cover_prompt">封面 %1$d/%2$d 张，要补几张吗？</string>
+    <string name="shelf_cover_add">去添加</string>
+    <string name="cover_crop_title">封面裁切</string>
+    <string name="cover_crop_cancel">返回</string>
+    <string name="cover_crop_done">完成</string>
+    <string name="cover_crop_hint">点格子选中：单指拖动、双指缩放；「完整显示」保留整图、空处填黑。封面已换好，不想调直接返回。</string>
+    <string name="cover_crop_fit">完整显示</string>
+    <string name="cover_crop_cover">裁切铺满</string>
+    <string name="cover_crop_apply_all">应用到全部</string>
+    <string name="cover_crop_reset">重置</string>
+    <string name="cover_crop_info">第 %1$d/%2$d 张 · %3$s</string>
+    <string name="cover_crop_fit_label">完整显示</string>
+    <string name="cover_crop_applied">已把这张的取景套给全部 %1$d 格</string>
+    <string name="cover_crop_reset_done">已恢复默认（居中铺满）</string>
+    <string name="cover_crop_loading">正在载入封面…</string>
+    <string name="cover_crop_empty">还没有可裁切的封面</string>
+    <string name="cover_crop_menu">裁切封面（取景）</string>
+    <string name="cover_crop_saved">封面已更新</string>
+    <string name="cover_crop_only_one">只有一张封面，不需要套用</string>
+    <string name="cover_crop_single">单图铺满 · %1$s</string>
+
+    <!-- 分页面教程：进到哪一页讲哪一页，一条只出现一次 -->
+    <string name="tour_done">知道了</string>
+    <string name="tour_close">关闭</string>
+    <string name="tour_again">使用教程</string>
+    <string name="tour_again_done">教程已重置，回到书架从第一条看起</string>
+
+    <string name="tour_shelf_title">书架</string>
+    <string name="tour_shelf_1">点卡片 —— 打开图集 / 文件夹</string>
+    <string name="tour_shelf_2">长按卡片 —— 拖动排序，拖到收纳夹上松手就放进去</string>
+    <string name="tour_shelf_3">长按 ⋮ —— 改卡片大小，1×1 到 3×3</string>
+    <string name="tour_shelf_4">点 ⋮ —— 改名、换封面、移进收纳夹</string>
+
+    <string name="tour_collection_title">收纳夹</string>
+    <string name="tour_collection_1">这里只放你挑进来的图集，同一张只会待在一个夹子里</string>
+    <string name="tour_collection_2">点右上 ＋ —— 继续往里加</string>
+    <string name="tour_collection_3">点「选择」—— 批量移出，或搬到别的夹子</string>
+
+    <string name="tour_empty_title">先放点东西进来</string>
+    <string name="tour_empty_1">点中间「＋ 文件夹」—— 从手机导入一个文件夹</string>
+    <string name="tour_empty_2">导入时选分层 —— 整张 / 按第一层 / 展开到底，选过会记住</string>
+    <string name="tour_empty_3">顶部「视频 / 漫画」—— 两套书架分开存，互不打扰</string>
+
+    <string name="tour_folder_title">文件夹</string>
+    <string name="tour_folder_1">点一行 —— 播放这个视频</string>
+    <string name="tour_folder_2">右上「播放全部」—— 从这个文件夹第一个开始往下播</string>
+    <string name="tour_folder_3">子文件夹可以直接点进去，返回会一级一级退</string>
+
+    <string name="tour_player_title">播放</string>
+    <string name="tour_player_1">上下滑 —— 切换视频</string>
+    <string name="tour_player_2">点画面 —— 暂停 / 继续；点最下面一条 —— 清屏</string>
+    <string name="tour_player_3">按住画面左右拖 —— 调进度</string>
+    <string name="tour_player_4">长按画面 —— 2 倍速；快速左划 —— 打开文件夹列表</string>
+
+    <string name="tour_reader_title">看漫画</string>
+    <string name="tour_reader_1">左右滑 —— 翻页；长图自动改成上下滑</string>
+    <string name="tour_reader_2">点画面 —— 显示 / 隐藏工具栏</string>
+    <string name="tour_reader_3">顶部「横读 / 竖读」—— 分页看，还是条漫连着看</string>
+    <string name="tour_reader_4">底部滑条 —— 拖到任意一页</string>
+</resources>

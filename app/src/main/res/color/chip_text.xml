@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 胶囊开关的文字：勾上琥珀，没勾次要色 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:color="@color/accent_amber" />
+    <item android:color="@color/text_secondary" />
+</selector>

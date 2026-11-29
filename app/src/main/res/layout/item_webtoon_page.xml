@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    竖向（条漫）模式的一页。整宽、高度按图片比例，图片之间没有 margin/padding，
+    所以上一张的底边和下一张的顶边是贴着的，滚动起来是连续的一条。
+
+    注意：这里必须是「容器 + 内层 ImageView」。RecyclerView 直接子 View 的
+    LayoutParams 由 RecyclerView 自己维护（里面存着 ViewHolder 引用），
+    适配器每次都 new 一个给根 View 会把那个引用抹成 null，下一次 layout 时
+    就会在 findMinMaxChildLayoutPositions 里空指针崩溃。
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/black">
+
+    <ImageView
+        android:id="@+id/ivWebtoon"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:adjustViewBounds="false"
+        android:background="@color/black"
+        android:contentDescription="@null"
+        android:scaleType="fitXY" />
+
+</FrameLayout>
